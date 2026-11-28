@@ -1,0 +1,59 @@
+{
+  "hash": "0x949f00bc3b8d7302db2ee450a9d174f0723ded0fbb2bae549dbb441b9fa5be7e",
+  "status": "FINALIZED",
+  "result": "MAJORITY_DISAGREE",
+  "leaders": [
+    {
+      "mode": "leader",
+      "vote": null,
+      "execution": "SUCCESS",
+      "eq": {
+        "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"\\\",\\\"reason\\\":\\\"INVALID_MODEL_RESPONSE\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"UNKNOWN\\\"}]}\""
+      },
+      "error": "",
+      "disagree": null
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "eq": {},
+      "error": "",
+      "disagree": 1
+    }
+  ],
+  "validators": [
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "eq": {},
+      "error": "",
+      "disagree": 1
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "eq": {},
+      "error": "",
+      "disagree": 1
+    },
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution": "ERROR",
+      "eq": {},
+      "error": "Validator execution cancelled after quorum",
+      "disagree": null
+    },
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution": "ERROR",
+      "eq": {},
+      "error": "Validator execution cancelled after quorum",
+      "disagree": null
+    }
+  ]
+}

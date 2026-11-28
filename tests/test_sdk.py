@@ -31,6 +31,7 @@ def test_pinned_sdk_lifecycle(direct_vm,direct_deploy,direct_alice,direct_bob):
     c,cid=setup_sdk(direct_vm,direct_deploy,direct_alice,direct_bob)
     c.assess(cid)
     assert json.loads(c.get_case(cid))['result']['outcome']=='VERIFIED'
+    assert direct_vm.run_validator() is True
     with direct_vm.expect_revert():c.finalize(cid)
     from genlayer import gl
     direct_vm.warp('2026-11-28T14:02:00Z');gl.message_raw['datetime']='2026-11-28T14:02:00Z'

@@ -1,0 +1,60 @@
+{
+  "export_format": "dependency-fence-rpc-projection-v1",
+  "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+  "hash": "0xb24a44bec8580803c9c3eb05a9e9c64af4be97b45e925b23eedba17c4b8c9385",
+  "status": "FINALIZED",
+  "result": "MAJORITY_AGREE",
+  "execution": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree"
+  },
+  "leader_receipt": [
+    {
+      "mode": "leader",
+      "vote": null,
+      "execution_result": "SUCCESS",
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "agree",
+      "execution_result": "SUCCESS",
+      "eq_outputs": {}
+    }
+  ],
+  "validators": [
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "agree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "agree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    }
+  ]
+}

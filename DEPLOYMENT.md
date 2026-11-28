@@ -31,3 +31,7 @@ Official references consulted:
 - https://docs.genlayer.com/developers/intelligent-contracts/equivalence-principle
 - https://docs.genlayer.com/developers/intelligent-contracts/features/non-determinism
 - https://docs.genlayer.com/developers/intelligent-contracts/examples/snippets
+
+The live documented-evidence case uses the exact policy in `docs/policy-live.json`. Its result assesses release-note and CI claims, not independently reproduced package behavior. The original broader case remains without a result after validator disagreements; see EVIDENCE.md.
+
+The complete transaction index is [docs/evidence-index.md](docs/evidence-index.md). After exporting the receipt prefix, `node scripts/verify_final.mjs` verifies the finalized case head, every receipt, source bytes and the finalization transaction in `evidence/finalized-live.json`.

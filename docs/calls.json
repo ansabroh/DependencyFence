@@ -1,6 +1,6 @@
 {
   "create": {
-    "policy_json": "{\"challenge_seconds\":60,\"max_cvss_tenths\":69,\"min_tests\":10,\"prohibited\":[\"unsafe-example\"],\"repository\":\"ansabroh/DependencyFence\",\"required_versions\":{\"fence-example\":\"2.1.0\"},\"requirements\":[{\"criterion\":\"The upgrade preserves the parse(input) API and its return shape.\",\"id\":\"API\"}],\"scan_after\":1795824000,\"scan_before\":1795840000,\"target_commit\":\"48411a9cca227e9789a3f165a8f7579d8ec53fab\",\"version\":1}",
+    "policy_json": "{\"challenge_seconds\":60,\"max_cvss_tenths\":69,\"min_tests\":10,\"prohibited\":[\"unsafe-example\"],\"repository\":\"ansabroh/DependencyFence\",\"required_versions\":{\"fence-example\":\"2.1.0\"},\"requirements\":[{\"criterion\":\"The release notes must explicitly state that parse(input) and its {value, errors} return shape are unchanged, and CI must document passing API regression tests covering success and malformed input. Assess these documented claims, without claiming independently reproduced software behavior.\",\"id\":\"API\"}],\"scan_after\":1795824000,\"scan_before\":1795840000,\"target_commit\":\"48411a9cca227e9789a3f165a8f7579d8ec53fab\",\"version\":1}",
     "reviewer": "USE_SEPARATE_STUDIO_ACCOUNT"
   },
   "lock": {

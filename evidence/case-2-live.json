@@ -1,0 +1,84 @@
+{
+  "finalize_at": 1795857261,
+  "head": "f6d34bdb0c3165f98672dc52fe6ee340f4b127e4e365a9483510ba7be2819388",
+  "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+  "pins": [
+    {
+      "bytes": 432,
+      "commit": "a8f9d7d581979f9167fe6ad8f673aaa057c842ba",
+      "path": "fixtures/ci_challenge.json",
+      "role": "ci",
+      "sha256": "3700e4a45f98ab8e36f557a8737b5972effb8496af02029d0a2bd4bfad25056d"
+    },
+    {
+      "bytes": 325,
+      "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+      "path": "fixtures/package-lock.json",
+      "role": "manifest",
+      "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+    },
+    {
+      "bytes": 234,
+      "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+      "path": "fixtures/release_notes.txt",
+      "role": "release_notes",
+      "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+    },
+    {
+      "bytes": 310,
+      "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+      "path": "fixtures/vulnerabilities.json",
+      "role": "vulnerabilities",
+      "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+    }
+  ],
+  "policy": {
+    "challenge_seconds": 300,
+    "max_cvss_tenths": 69,
+    "min_tests": 10,
+    "prohibited": [
+      "unsafe-example"
+    ],
+    "repository": "ansabroh/DependencyFence",
+    "required_versions": {
+      "fence-example": "2.1.0"
+    },
+    "requirements": [
+      {
+        "criterion": "The release notes must explicitly state that parse(input) and its {value, errors} return shape are unchanged, and CI must document passing API regression tests covering success and malformed input. Assess these documented claims, without claiming independently reproduced software behavior.",
+        "id": "API"
+      }
+    ],
+    "scan_after": 1795824000,
+    "scan_before": 1795840000,
+    "target_commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+    "version": 1
+  },
+  "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+  "receipt_count": 7,
+  "result": {
+    "checks": {
+      "failures": [],
+      "inventory_hash": "27f10f9677d964c41df62e1ac2072dfc25e68d5f3b1d4846ed430cf026496b7e",
+      "missing_tests": [],
+      "packages": 1
+    },
+    "error": "",
+    "evidence_hash": "b3b593e48b7d23b59a097308bfb4fabe37a82bc3b9f2b95ac7abe0a3848385cc",
+    "outcome": "VERIFIED",
+    "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+    "review": [
+      {
+        "id": "API",
+        "quote": "The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.",
+        "reason": "The release notes explicitly state that parse(input) and its {value, errors} return shape are unchanged. The CI artifact documents a passing run (passed true, failed 0, 12 tests) and says its API regression tests cover success and malformed input. It also says parse(input) keeps its signature and the same {value, errors} shape. This assesses the documented claims only and does not show independently reproduced behavior.",
+        "role": "release_notes",
+        "status": "PASS"
+      }
+    ],
+    "round": 2
+  },
+  "reviewer": "0x67da51fd9ac1d52f34f5d01d06da8548979fc514",
+  "round": 2,
+  "state": "FINAL"
+}

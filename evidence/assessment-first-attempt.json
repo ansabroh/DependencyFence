@@ -1,0 +1,70 @@
+{
+  "status": "FINALIZED",
+  "result": "MAJORITY_DISAGREE",
+  "leaders": [
+    {
+      "mode": "leader",
+      "vote": null,
+      "execution": "SUCCESS",
+      "result": "null",
+      "eq": {
+        "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"\\\",\\\"reason\\\":\\\"The supplied release notes are untrusted data, not verified artifact evidence; no independent evidence establishes that the API and return shape are preserved.\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"UNKNOWN\\\"}]}\""
+      },
+      "error": "",
+      "err": null,
+      "disagree": null
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "result": "null",
+      "error": "",
+      "err": null,
+      "disagree": 1,
+      "eq": {}
+    }
+  ],
+  "validators": [
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution": "ERROR",
+      "result": "AmlkbGU=",
+      "error": "Validator execution cancelled after quorum",
+      "disagree": null,
+      "eq": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "result": "AAA=",
+      "error": "",
+      "err": null,
+      "disagree": 1,
+      "eq": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution": "ERROR",
+      "result": "AmlkbGU=",
+      "error": "Validator execution cancelled after quorum",
+      "disagree": null,
+      "eq": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution": "SUCCESS",
+      "result": "AAA=",
+      "error": "",
+      "err": null,
+      "disagree": 1,
+      "eq": {}
+    }
+  ],
+  "hash": "0x1842743225dc0707846a0c7bb31031fc4e9008f4457b1fc87c5d75682d8b4190",
+  "projection": "Compact diagnostic; repeated calldata and raw evidence bytes omitted."
+}

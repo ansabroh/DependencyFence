@@ -11,7 +11,7 @@
   },
   "requirements": [
     {
-      "criterion": "The upgrade preserves the parse(input) API and its return shape.",
+      "criterion": "The release notes must explicitly state that parse(input) and its {value, errors} return shape are unchanged, and CI must document passing API regression tests covering success and malformed input. Assess these documented claims, without claiming independently reproduced software behavior.",
       "id": "API"
     }
   ],

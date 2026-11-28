@@ -1,0 +1,25 @@
+{
+  "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+  "case_id": "2",
+  "state": "FINAL",
+  "outcome": "VERIFIED",
+  "scope": "Locked documented-evidence criterion; synthetic source/report fixtures, not independently reproduced software behavior.",
+  "round": 2,
+  "receipt_count": 7,
+  "head": "f6d34bdb0c3165f98672dc52fe6ee340f4b127e4e365a9483510ba7be2819388",
+  "source_matches": true,
+  "source_sha256": "e37f0774f7eef8920ca20c71bbf59ab646baae7f4dbe141f4567cf3bb1b630a4",
+  "finalization": {
+    "hash": "0x0ccf4445808bda0172d37143a1a148513513a5aef1ce20283e3320516c63ee84",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "votes": {
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+    },
+    "leader_only": false
+  }
+}

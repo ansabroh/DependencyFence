@@ -45,3 +45,11 @@ python scripts/verify_receipts.py evidence/case-live.json evidence/receipts-live
 Each ASSESS detail contains the result and its decision hash. A challenge preserves that history, clears the current result, and requires different pins while retaining the immutable policy and source target.
 
 `evidence/deployment.json` and exported RPC receipts distinguish deployed state from mocked tests. Only explicitly recorded finalized SUCCESS transactions demonstrate live execution; schema success and a deployment alone do not prove semantic consensus.
+
+## Live fixture scopes
+
+Case 1 locks a broad claim about preserving actual API behavior. Two assessments were rejected by validators; that case remains SUBMITTED with no assessment result. The rejected transactions are retained in the deployment manifest and diagnostic exports.
+
+Case 2 is a separate immutable policy, not an edit to case 1. Its criterion explicitly assesses what the release notes and CI report document, rather than independently reproduced software behavior. It uses the same security thresholds and source commit, and a 300-second challenge window. Its exact policy and historical arguments are `docs/policy-live.json` and `docs/calls-live.json`. Any successful result for case 2 applies only to that documented-evidence scope.
+
+The v1 path grammar allows letters, digits, underscore and hyphen in the first path segment, with dots allowed in subsequent segments. For conventional `.json` filenames, use a directory path such as `fixtures/package-lock.json` or `evidence/package-lock.json` in the locked target commit. Root-level dotted filenames are not accepted by this version.

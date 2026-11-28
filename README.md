@@ -4,6 +4,8 @@ A standalone GenLayer Intelligent Contract for evidence-backed dependency upgrad
 
 **Contract:** [0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290](https://explorer-studio.genlayer.com/address/0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290) · GenLayer Studio / Studionet
 
+**Validation:** 60 tests pass. Live case 2 completed the full lifecycle, including a challenge and reassessment, and finalized VERIFIED for its documented-evidence criterion. [Finalized evidence](evidence/finalized-live.json) · [Transactions](docs/evidence-index.md)
+
 **Scope:** An assessment of submitted evidence against an agreed policy, never a guarantee of vulnerability-free software. Current adapter supports npm package-lock v3 with exact stable semantic versions. The supplied example package, reports and release notes are explicitly synthetic.
 
 ## Outcomes
@@ -35,6 +37,8 @@ Four roles: `manifest`, `vulnerabilities`, `release_notes`, `ci`. Every pin cont
 
 Fetched response status, digest and exact byte length must agree. Four files, at most 16 KB each and 32 KB combined; 100 installed package entries, 100 vulnerability instances, 8 semantic requirements. No submitted code is executed. See [EVIDENCE.md](EVIDENCE.md) for schemas and limitations.
 
+Evidence files with dotted filenames must be placed under a directory, such as `evidence/package-lock.json`; root-level dotted filenames are outside the v1 path grammar.
+
 Git provenance proves which bytes were submitted; it does **not** prove a scanner was exhaustive or CI actually ran. These are repository-authored reports, not issuer-signed attestations. A malicious maintainer can fabricate reports. Consumers must independently trust the evidence publisher and the locked policy. The verifier does not contact advisory databases, check npm tarball provenance, or discover absent vulnerabilities.
 
 ## Run checks
@@ -50,6 +54,8 @@ npm ci
 npm run schema
 ```
 
-58 tests cover all four outcomes, nested version mismatches, prohibited dependencies, CVSS boundaries, CI coverage mapping, malformed inputs, hash/byte mismatch, unsafe URLs, fabricated quotes, independent validator rejection, roles, challenge bounds, finality and receipt integrity. One test executes the actual pinned SDK with mocked I/O; tests are not live multi-node evidence.
+60 tests cover all four outcomes, nested version mismatches, prohibited dependencies, CVSS boundaries, CI coverage mapping, malformed inputs, hash/byte mismatch, unsafe URLs, fabricated quotes, independent validator rejection, roles, challenge bounds, finality and receipt integrity. One test executes the actual pinned SDK with mocked I/O; tests are not live multi-node evidence.
 
 See [DEPLOYMENT.md](DEPLOYMENT.md), [SECURITY.md](SECURITY.md), [SUBMISSION.md](SUBMISSION.md) and [docs/architecture.md](docs/architecture.md).
+
+The live documented-evidence case uses the exact policy in `docs/policy-live.json`. Its result assesses release-note and CI claims, not independently reproduced package behavior. The original broader case remains without a result after validator disagreements; see EVIDENCE.md.

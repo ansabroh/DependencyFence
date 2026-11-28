@@ -1,0 +1,63 @@
+{
+  "export_format": "dependency-fence-rpc-projection-v1",
+  "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+  "hash": "0x1842743225dc0707846a0c7bb31031fc4e9008f4457b1fc87c5d75682d8b4190",
+  "status": "FINALIZED",
+  "result": "MAJORITY_DISAGREE",
+  "execution": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree"
+  },
+  "leader_receipt": [
+    {
+      "mode": "leader",
+      "vote": null,
+      "execution_result": "SUCCESS",
+      "eq_outputs": {
+        "0": "\"{\\\"ci\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"failed\\\\\\\": 0,\\\\n  \\\\\\\"passed\\\\\\\": true,\\\\n  \\\\\\\"requirement_ids\\\\\\\": [\\\\n    \\\\\\\"API\\\\\\\"\\\\n  ],\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"skipped\\\\\\\": 0,\\\\n  \\\\\\\"summary\\\\\\\": \\\\\\\"Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input.\\\\\\\",\\\\n  \\\\\\\"tests\\\\\\\": 12\\\\n}\\\\n\\\",\\\"manifest\\\":\\\"{\\\\n  \\\\\\\"lockfileVersion\\\\\\\": 3,\\\\n  \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n  \\\\\\\"packages\\\\\\\": {\\\\n    \\\\\\\"\\\\\\\": {\\\\n      \\\\\\\"dependencies\\\\\\\": {\\\\n        \\\\\\\"fence-example\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n      },\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n    },\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n}\\\\n\\\",\\\"release_notes\\\":\\\"Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.\\\\n\\\",\\\"vulnerabilities\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"inventory\\\\\\\": {\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"fence-example\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"scanned_at\\\\\\\": 1795830000,\\\\n  \\\\\\\"scanner\\\\\\\": \\\\\\\"synthetic-fixture/1 (not a real security scan)\\\\\\\",\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"vulnerabilities\\\\\\\": []\\\\n}\\\\n\\\"}\"",
+        "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"\\\",\\\"reason\\\":\\\"The supplied release notes are untrusted data, not verified artifact evidence; no independent evidence establishes that the API and return shape are preserved.\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"UNKNOWN\\\"}]}\""
+      }
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "eq_outputs": {}
+    }
+  ],
+  "validators": [
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": 1,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null,
+      "eq_outputs": {}
+    },
+    {
+      "mode": "validator",
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": 1,
+      "eq_outputs": {}
+    }
+  ]
+}

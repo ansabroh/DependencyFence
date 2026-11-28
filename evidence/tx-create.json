@@ -1,4 +1,6 @@
 {
+  "export_format": "dependency-fence-rpc-projection-v1",
+  "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
   "hash": "0x6615b0d81415f8642626dc3b6583643fe20c7e9217a575abe12ca71d2ae94f66",
   "status": "FINALIZED",
   "result": "MAJORITY_AGREE",
@@ -21,7 +23,8 @@
     {
       "mode": "validator",
       "vote": "agree",
-      "execution_result": "SUCCESS"
+      "execution_result": "SUCCESS",
+      "eq_outputs": {}
     }
   ],
   "validators": [
@@ -29,25 +32,29 @@
       "mode": "validator",
       "vote": "idle",
       "execution_result": "ERROR",
-      "nondet_disagree": null
+      "nondet_disagree": null,
+      "eq_outputs": {}
     },
     {
       "mode": "validator",
       "vote": "agree",
       "execution_result": "SUCCESS",
-      "nondet_disagree": null
+      "nondet_disagree": null,
+      "eq_outputs": {}
     },
     {
       "mode": "validator",
       "vote": "idle",
       "execution_result": "ERROR",
-      "nondet_disagree": null
+      "nondet_disagree": null,
+      "eq_outputs": {}
     },
     {
       "mode": "validator",
       "vote": "agree",
       "execution_result": "SUCCESS",
-      "nondet_disagree": null
+      "nondet_disagree": null,
+      "eq_outputs": {}
     }
   ]
 }

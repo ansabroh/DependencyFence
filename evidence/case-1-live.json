@@ -1,0 +1,63 @@
+{
+  "finalize_at": 0,
+  "head": "6770d6d4b7c4c4ae4da546600efe0062725345a62680872a5810801d8243decc",
+  "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+  "pins": [
+    {
+      "bytes": 381,
+      "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+      "path": "fixtures/ci.json",
+      "role": "ci",
+      "sha256": "ea4677575fb1a487fbc76742bd1f9f10857d76b579fc8b16bdccdf4af9946bd9"
+    },
+    {
+      "bytes": 325,
+      "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+      "path": "fixtures/package-lock.json",
+      "role": "manifest",
+      "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+    },
+    {
+      "bytes": 234,
+      "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+      "path": "fixtures/release_notes.txt",
+      "role": "release_notes",
+      "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+    },
+    {
+      "bytes": 310,
+      "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+      "path": "fixtures/vulnerabilities.json",
+      "role": "vulnerabilities",
+      "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+    }
+  ],
+  "policy": {
+    "challenge_seconds": 60,
+    "max_cvss_tenths": 69,
+    "min_tests": 10,
+    "prohibited": [
+      "unsafe-example"
+    ],
+    "repository": "ansabroh/DependencyFence",
+    "required_versions": {
+      "fence-example": "2.1.0"
+    },
+    "requirements": [
+      {
+        "criterion": "The upgrade preserves the parse(input) API and its return shape.",
+        "id": "API"
+      }
+    ],
+    "scan_after": 1795824000,
+    "scan_before": 1795840000,
+    "target_commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+    "version": 1
+  },
+  "policy_hash": "c4acab3e27e0cf8e0a84349c2962c6256c2f666e59bbfcdb6ee0294997116e95",
+  "receipt_count": 3,
+  "result": null,
+  "reviewer": "0x67da51fd9ac1d52f34f5d01d06da8548979fc514",
+  "round": 1,
+  "state": "SUBMITTED"
+}

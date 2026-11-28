@@ -1,0 +1,211 @@
+[
+  {
+    "action": "CREATE",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795856700,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58"
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "1dc3715a501d7b95da32b517f1cf1af2a62afdc756ea257a37f32f904975fe9a",
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sequence": 1
+  },
+  {
+    "action": "LOCK",
+    "actor": "0x67Da51Fd9AC1d52F34F5d01d06da8548979fC514",
+    "at": 1795856748,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58"
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "ba181635b86177348bac08cdabe3a5a0851952ae6aac326f4b52c8dd3d72301f",
+    "previous": "1dc3715a501d7b95da32b517f1cf1af2a62afdc756ea257a37f32f904975fe9a",
+    "sequence": 2
+  },
+  {
+    "action": "SUBMIT",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795856800,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "pins": [
+        {
+          "bytes": 381,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/ci.json",
+          "role": "ci",
+          "sha256": "ea4677575fb1a487fbc76742bd1f9f10857d76b579fc8b16bdccdf4af9946bd9"
+        },
+        {
+          "bytes": 325,
+          "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+          "path": "fixtures/package-lock.json",
+          "role": "manifest",
+          "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+        },
+        {
+          "bytes": 234,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/release_notes.txt",
+          "role": "release_notes",
+          "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+        },
+        {
+          "bytes": 310,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/vulnerabilities.json",
+          "role": "vulnerabilities",
+          "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+        }
+      ]
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "bff7ad1813544cc5488965eaccafcd056dcd83bd3d5d9976f9b4399836ed9763",
+    "previous": "ba181635b86177348bac08cdabe3a5a0851952ae6aac326f4b52c8dd3d72301f",
+    "sequence": 3
+  },
+  {
+    "action": "ASSESS",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795856832,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "decision_hash": "cbca336d8fcb24bd61b16d63a9df3130fc157dcafb0b5e0753fe5d670369f936",
+      "result": {
+        "checks": {
+          "failures": [],
+          "inventory_hash": "27f10f9677d964c41df62e1ac2072dfc25e68d5f3b1d4846ed430cf026496b7e",
+          "missing_tests": [],
+          "packages": 1
+        },
+        "error": "",
+        "evidence_hash": "8bdad543544eb2fd0488aeb392d761135078a73fd84e1a6569c60cae8a149b28",
+        "outcome": "VERIFIED",
+        "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+        "review": [
+          {
+            "id": "API",
+            "quote": "The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.",
+            "reason": "Release notes explicitly state both required API invariants. CI documents passed=true, failed=0, skipped=0, and all 12 tests passing, with API regression tests covering success and malformed input. This assesses the documented claims only; it does not claim independently reproduced behavior or infer API compatibility from CI success alone.",
+            "role": "release_notes",
+            "status": "PASS"
+          }
+        ],
+        "round": 1
+      }
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "09a183b383381a0f622df2f3e0550343b145f7972fd0b0a4b8a4f4ed4180661b",
+    "previous": "bff7ad1813544cc5488965eaccafcd056dcd83bd3d5d9976f9b4399836ed9763",
+    "sequence": 4
+  },
+  {
+    "action": "CHALLENGE",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795856883,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "pins": [
+        {
+          "bytes": 432,
+          "commit": "a8f9d7d581979f9167fe6ad8f673aaa057c842ba",
+          "path": "fixtures/ci_challenge.json",
+          "role": "ci",
+          "sha256": "3700e4a45f98ab8e36f557a8737b5972effb8496af02029d0a2bd4bfad25056d"
+        },
+        {
+          "bytes": 325,
+          "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+          "path": "fixtures/package-lock.json",
+          "role": "manifest",
+          "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+        },
+        {
+          "bytes": 234,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/release_notes.txt",
+          "role": "release_notes",
+          "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+        },
+        {
+          "bytes": 310,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/vulnerabilities.json",
+          "role": "vulnerabilities",
+          "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+        }
+      ],
+      "reason": "Review additional pinned CI compatibility clarification and preserve the original assessment history."
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "c2f0bffc6120100a99ccb9af47e27a60eb452ac6b69585727d74dce1ec790276",
+    "previous": "09a183b383381a0f622df2f3e0550343b145f7972fd0b0a4b8a4f4ed4180661b",
+    "sequence": 5
+  },
+  {
+    "action": "ASSESS",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795856961,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "decision_hash": "aa28e837f61f87416645e5412f6f8d57c378d50318260de33d1bd53b51735721",
+      "result": {
+        "checks": {
+          "failures": [],
+          "inventory_hash": "27f10f9677d964c41df62e1ac2072dfc25e68d5f3b1d4846ed430cf026496b7e",
+          "missing_tests": [],
+          "packages": 1
+        },
+        "error": "",
+        "evidence_hash": "b3b593e48b7d23b59a097308bfb4fabe37a82bc3b9f2b95ac7abe0a3848385cc",
+        "outcome": "VERIFIED",
+        "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+        "review": [
+          {
+            "id": "API",
+            "quote": "The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.",
+            "reason": "The release notes explicitly state that parse(input) and its {value, errors} return shape are unchanged. The CI artifact documents a passing run (passed true, failed 0, 12 tests) and says its API regression tests cover success and malformed input. It also says parse(input) keeps its signature and the same {value, errors} shape. This assesses the documented claims only and does not show independently reproduced behavior.",
+            "role": "release_notes",
+            "status": "PASS"
+          }
+        ],
+        "round": 2
+      }
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "2ecc30d4745ea3f53d2206877dc66dedd048f1996be0b378cc040773023353f3",
+    "previous": "c2f0bffc6120100a99ccb9af47e27a60eb452ac6b69585727d74dce1ec790276",
+    "sequence": 6
+  },
+  {
+    "action": "FINALIZE",
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "at": 1795857287,
+    "case_id": "2",
+    "chain_id": 61999,
+    "contract": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+    "detail": {
+      "decision_hash": "aa28e837f61f87416645e5412f6f8d57c378d50318260de33d1bd53b51735721",
+      "outcome": "VERIFIED"
+    },
+    "domain": "DependencyFence/v1",
+    "hash": "f6d34bdb0c3165f98672dc52fe6ee340f4b127e4e365a9483510ba7be2819388",
+    "previous": "2ecc30d4745ea3f53d2206877dc66dedd048f1996be0b378cc040773023353f3",
+    "sequence": 7
+  }
+]

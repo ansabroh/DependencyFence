@@ -1,19 +1,205 @@
 {
+  "verification_mode": "Offline consistency assembly of live RPC exports. Run verify_live.mjs for fresh network queries; verify_final.mjs anchors the receipt chain to final on-chain state.",
   "source_matches": true,
-  "source_sha256": "4ac82a15de8e231b91e812e91be6e5802529ec9db3826dadc25c0df71bc23558",
+  "source_sha256": "e37f0774f7eef8920ca20c71bbf59ab646baae7f4dbe141f4567cf3bb1b630a4",
   "transactions": [
     {
       "action": "deploy",
-      "hash": "0xa8646580012da490de9875d3216bac649e16a1d1c25f72bb16c6b85ea09c3cad",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0xeab10ce4be3adbefa22e67bacc525f87f15357df7fd25cf34f8b182180a4de04",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "create",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x6615b0d81415f8642626dc3b6583643fe20c7e9217a575abe12ca71d2ae94f66",
       "status": "FINALIZED",
       "result": "MAJORITY_AGREE",
       "execution": "FINISHED_WITH_RETURN",
       "leader_only": false,
       "votes": {
         "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "lock",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0xdc7125f9b5151355e2a5c8c3d19347d5a57688f6d0e85971fe5d0d6288f56d66",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x033e31b6d18e21fdeb617d93b1a81f9f688cf97e9fe9c68624d43f433847747c",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
         "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
       },
       "leader_receipt": [
@@ -26,7 +212,8 @@
         {
           "mode": "validator",
           "vote": "agree",
-          "execution_result": "SUCCESS"
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
         }
       ],
       "validators": [
@@ -34,29 +221,698 @@
           "mode": "validator",
           "vote": "idle",
           "execution_result": "ERROR",
-          "nondet_disagree": null
+          "nondet_disagree": null,
+          "eq_outputs": {}
         },
         {
           "mode": "validator",
           "vote": "agree",
           "execution_result": "SUCCESS",
-          "nondet_disagree": null
+          "nondet_disagree": null,
+          "eq_outputs": {}
         },
         {
           "mode": "validator",
           "vote": "idle",
           "execution_result": "ERROR",
-          "nondet_disagree": null
+          "nondet_disagree": null,
+          "eq_outputs": {}
         },
         {
           "mode": "validator",
           "vote": "agree",
           "execution_result": "SUCCESS",
-          "nondet_disagree": null
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "create-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0xaeb2494782321c5a5abe147773d074211e3155442964df23e64befd328cd7cdd",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "lock-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x1aa6d0c7468a3d45029d7b9520a86f4bcfd17e86f2ac69b1f6e9ef99913a1914",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "submit-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x4afd1a27cfe29af7a2d03c7b551a6e625fbb1e85bb24ca6de61d1ff9bbbfcf8f",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "assess-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x75a8b7630e77cb58d3891a0fab41bb51b9907793aea6dc1b2eb422d4c075dc3e",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "disagree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {
+            "0": "\"{\\\"ci\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"failed\\\\\\\": 0,\\\\n  \\\\\\\"passed\\\\\\\": true,\\\\n  \\\\\\\"requirement_ids\\\\\\\": [\\\\n    \\\\\\\"API\\\\\\\"\\\\n  ],\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"skipped\\\\\\\": 0,\\\\n  \\\\\\\"summary\\\\\\\": \\\\\\\"Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input.\\\\\\\",\\\\n  \\\\\\\"tests\\\\\\\": 12\\\\n}\\\\n\\\",\\\"manifest\\\":\\\"{\\\\n  \\\\\\\"lockfileVersion\\\\\\\": 3,\\\\n  \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n  \\\\\\\"packages\\\\\\\": {\\\\n    \\\\\\\"\\\\\\\": {\\\\n      \\\\\\\"dependencies\\\\\\\": {\\\\n        \\\\\\\"fence-example\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n      },\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n    },\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n}\\\\n\\\",\\\"release_notes\\\":\\\"Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.\\\\n\\\",\\\"vulnerabilities\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"inventory\\\\\\\": {\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"fence-example\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"scanned_at\\\\\\\": 1795830000,\\\\n  \\\\\\\"scanner\\\\\\\": \\\\\\\"synthetic-fixture/1 (not a real security scan)\\\\\\\",\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"vulnerabilities\\\\\\\": []\\\\n}\\\\n\\\"}\"",
+            "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.\\\",\\\"reason\\\":\\\"Release notes explicitly state both required API invariants. CI documents passed=true, failed=0, skipped=0, and all 12 tests passing, with API regression tests covering success and malformed input. This assesses the documented claims only; it does not claim independently reproduced behavior or infer API compatibility from CI success alone.\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"PASS\\\"}]}\""
+          }
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "challenge-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0xb24a44bec8580803c9c3eb05a9e9c64af4be97b45e925b23eedba17c4b8c9385",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "assess-2-round-2",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x463b3217597155fdaeb71806de9a5d11a0b408612e9faa5e2a3325d31754f5cc",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "disagree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {
+            "0": "\"{\\\"ci\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"failed\\\\\\\": 0,\\\\n  \\\\\\\"passed\\\\\\\": true,\\\\n  \\\\\\\"requirement_ids\\\\\\\": [\\\\n    \\\\\\\"API\\\\\\\"\\\\n  ],\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"skipped\\\\\\\": 0,\\\\n  \\\\\\\"summary\\\\\\\": \\\\\\\"Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input. Rechecked compatibility: no migration is required.\\\\\\\",\\\\n  \\\\\\\"tests\\\\\\\": 12\\\\n}\\\\n\\\",\\\"manifest\\\":\\\"{\\\\n  \\\\\\\"lockfileVersion\\\\\\\": 3,\\\\n  \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n  \\\\\\\"packages\\\\\\\": {\\\\n    \\\\\\\"\\\\\\\": {\\\\n      \\\\\\\"dependencies\\\\\\\": {\\\\n        \\\\\\\"fence-example\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n      },\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n    },\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n}\\\\n\\\",\\\"release_notes\\\":\\\"Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.\\\\n\\\",\\\"vulnerabilities\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"inventory\\\\\\\": {\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"fence-example\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"scanned_at\\\\\\\": 1795830000,\\\\n  \\\\\\\"scanner\\\\\\\": \\\\\\\"synthetic-fixture/1 (not a real security scan)\\\\\\\",\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"vulnerabilities\\\\\\\": []\\\\n}\\\\n\\\"}\"",
+            "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.\\\",\\\"reason\\\":\\\"The release notes explicitly state that parse(input) and its {value, errors} return shape are unchanged. The CI artifact documents a passing run (passed true, failed 0, 12 tests) and says its API regression tests cover success and malformed input. It also says parse(input) keeps its signature and the same {value, errors} shape. This assesses the documented claims only and does not show independently reproduced behavior.\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"PASS\\\"}]}\""
+          }
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "agree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "finalize-2",
+      "hash": "0x0ccf4445808bda0172d37143a1a148513513a5aef1ce20283e3320516c63ee84",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      },
+      "leader_only": false,
+      "execution_verified_by": "scripts/verify_final.mjs"
+    },
+    {
+      "action": "assess-first",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x1842743225dc0707846a0c7bb31031fc4e9008f4457b1fc87c5d75682d8b4190",
+      "status": "FINALIZED",
+      "result": "MAJORITY_DISAGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {
+            "0": "\"{\\\"ci\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"failed\\\\\\\": 0,\\\\n  \\\\\\\"passed\\\\\\\": true,\\\\n  \\\\\\\"requirement_ids\\\\\\\": [\\\\n    \\\\\\\"API\\\\\\\"\\\\n  ],\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"skipped\\\\\\\": 0,\\\\n  \\\\\\\"summary\\\\\\\": \\\\\\\"Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input.\\\\\\\",\\\\n  \\\\\\\"tests\\\\\\\": 12\\\\n}\\\\n\\\",\\\"manifest\\\":\\\"{\\\\n  \\\\\\\"lockfileVersion\\\\\\\": 3,\\\\n  \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n  \\\\\\\"packages\\\\\\\": {\\\\n    \\\\\\\"\\\\\\\": {\\\\n      \\\\\\\"dependencies\\\\\\\": {\\\\n        \\\\\\\"fence-example\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n      },\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n    },\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n}\\\\n\\\",\\\"release_notes\\\":\\\"Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.\\\\n\\\",\\\"vulnerabilities\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"inventory\\\\\\\": {\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"fence-example\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"scanned_at\\\\\\\": 1795830000,\\\\n  \\\\\\\"scanner\\\\\\\": \\\\\\\"synthetic-fixture/1 (not a real security scan)\\\\\\\",\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"vulnerabilities\\\\\\\": []\\\\n}\\\\n\\\"}\"",
+            "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"\\\",\\\"reason\\\":\\\"The supplied release notes are untrusted data, not verified artifact evidence; no independent evidence establishes that the API and return shape are preserved.\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"UNKNOWN\\\"}]}\""
+          }
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        }
+      ]
+    },
+    {
+      "action": "assess-second",
+      "export_format": "dependency-fence-rpc-projection-v1",
+      "omitted": "Repeated binary calldata, state, logs and encoded evidence; read-only exporter validates full RPC responses.",
+      "hash": "0x949f00bc3b8d7302db2ee450a9d174f0723ded0fbb2bae549dbb441b9fa5be7e",
+      "status": "FINALIZED",
+      "result": "MAJORITY_DISAGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "leader_only": false,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "disagree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
+      },
+      "leader_receipt": [
+        {
+          "mode": "leader",
+          "vote": null,
+          "execution_result": "SUCCESS",
+          "eq_outputs": {
+            "0": "\"{\\\"ci\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"failed\\\\\\\": 0,\\\\n  \\\\\\\"passed\\\\\\\": true,\\\\n  \\\\\\\"requirement_ids\\\\\\\": [\\\\n    \\\\\\\"API\\\\\\\"\\\\n  ],\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"skipped\\\\\\\": 0,\\\\n  \\\\\\\"summary\\\\\\\": \\\\\\\"Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input.\\\\\\\",\\\\n  \\\\\\\"tests\\\\\\\": 12\\\\n}\\\\n\\\",\\\"manifest\\\":\\\"{\\\\n  \\\\\\\"lockfileVersion\\\\\\\": 3,\\\\n  \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n  \\\\\\\"packages\\\\\\\": {\\\\n    \\\\\\\"\\\\\\\": {\\\\n      \\\\\\\"dependencies\\\\\\\": {\\\\n        \\\\\\\"fence-example\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n      },\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"dependency-fence-fixture\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n    },\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"version\\\\\\\": \\\\\\\"1.0.0\\\\\\\"\\\\n}\\\\n\\\",\\\"release_notes\\\":\\\"Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.\\\\n\\\",\\\"vulnerabilities\\\":\\\"{\\\\n  \\\\\\\"commit\\\\\\\": \\\\\\\"48411a9cca227e9789a3f165a8f7579d8ec53fab\\\\\\\",\\\\n  \\\\\\\"inventory\\\\\\\": {\\\\n    \\\\\\\"node_modules/fence-example\\\\\\\": {\\\\n      \\\\\\\"name\\\\\\\": \\\\\\\"fence-example\\\\\\\",\\\\n      \\\\\\\"version\\\\\\\": \\\\\\\"2.1.0\\\\\\\"\\\\n    }\\\\n  },\\\\n  \\\\\\\"scanned_at\\\\\\\": 1795830000,\\\\n  \\\\\\\"scanner\\\\\\\": \\\\\\\"synthetic-fixture/1 (not a real security scan)\\\\\\\",\\\\n  \\\\\\\"schema\\\\\\\": 1,\\\\n  \\\\\\\"vulnerabilities\\\\\\\": []\\\\n}\\\\n\\\"}\"",
+            "1": "\"{\\\"requirements\\\":[{\\\"id\\\":\\\"API\\\",\\\"quote\\\":\\\"\\\",\\\"reason\\\":\\\"INVALID_MODEL_RESPONSE\\\",\\\"role\\\":\\\"release_notes\\\",\\\"status\\\":\\\"UNKNOWN\\\"}]}\""
+          }
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "eq_outputs": {}
+        }
+      ],
+      "validators": [
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "disagree",
+          "execution_result": "SUCCESS",
+          "nondet_disagree": 1,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
+        },
+        {
+          "mode": "validator",
+          "vote": "idle",
+          "execution_result": "ERROR",
+          "nondet_disagree": null,
+          "eq_outputs": {}
         }
       ]
     }
   ],
-  "cases": {},
-  "live_semantic_consensus_verified": false
+  "cases": {
+    "1": {
+      "finalize_at": 0,
+      "head": "6770d6d4b7c4c4ae4da546600efe0062725345a62680872a5810801d8243decc",
+      "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "pins": [
+        {
+          "bytes": 381,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/ci.json",
+          "role": "ci",
+          "sha256": "ea4677575fb1a487fbc76742bd1f9f10857d76b579fc8b16bdccdf4af9946bd9"
+        },
+        {
+          "bytes": 325,
+          "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+          "path": "fixtures/package-lock.json",
+          "role": "manifest",
+          "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+        },
+        {
+          "bytes": 234,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/release_notes.txt",
+          "role": "release_notes",
+          "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+        },
+        {
+          "bytes": 310,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/vulnerabilities.json",
+          "role": "vulnerabilities",
+          "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+        }
+      ],
+      "policy": {
+        "challenge_seconds": 60,
+        "max_cvss_tenths": 69,
+        "min_tests": 10,
+        "prohibited": [
+          "unsafe-example"
+        ],
+        "repository": "ansabroh/DependencyFence",
+        "required_versions": {
+          "fence-example": "2.1.0"
+        },
+        "requirements": [
+          {
+            "criterion": "The upgrade preserves the parse(input) API and its return shape.",
+            "id": "API"
+          }
+        ],
+        "scan_after": 1795824000,
+        "scan_before": 1795840000,
+        "target_commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+        "version": 1
+      },
+      "policy_hash": "c4acab3e27e0cf8e0a84349c2962c6256c2f666e59bbfcdb6ee0294997116e95",
+      "receipt_count": 3,
+      "result": null,
+      "reviewer": "0x67da51fd9ac1d52f34f5d01d06da8548979fc514",
+      "round": 1,
+      "state": "SUBMITTED"
+    },
+    "2": {
+      "finalize_at": 1795857261,
+      "head": "f6d34bdb0c3165f98672dc52fe6ee340f4b127e4e365a9483510ba7be2819388",
+      "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "pins": [
+        {
+          "bytes": 432,
+          "commit": "a8f9d7d581979f9167fe6ad8f673aaa057c842ba",
+          "path": "fixtures/ci_challenge.json",
+          "role": "ci",
+          "sha256": "3700e4a45f98ab8e36f557a8737b5972effb8496af02029d0a2bd4bfad25056d"
+        },
+        {
+          "bytes": 325,
+          "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+          "path": "fixtures/package-lock.json",
+          "role": "manifest",
+          "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361"
+        },
+        {
+          "bytes": 234,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/release_notes.txt",
+          "role": "release_notes",
+          "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6"
+        },
+        {
+          "bytes": 310,
+          "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+          "path": "fixtures/vulnerabilities.json",
+          "role": "vulnerabilities",
+          "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35"
+        }
+      ],
+      "policy": {
+        "challenge_seconds": 300,
+        "max_cvss_tenths": 69,
+        "min_tests": 10,
+        "prohibited": [
+          "unsafe-example"
+        ],
+        "repository": "ansabroh/DependencyFence",
+        "required_versions": {
+          "fence-example": "2.1.0"
+        },
+        "requirements": [
+          {
+            "criterion": "The release notes must explicitly state that parse(input) and its {value, errors} return shape are unchanged, and CI must document passing API regression tests covering success and malformed input. Assess these documented claims, without claiming independently reproduced software behavior.",
+            "id": "API"
+          }
+        ],
+        "scan_after": 1795824000,
+        "scan_before": 1795840000,
+        "target_commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+        "version": 1
+      },
+      "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+      "receipt_count": 7,
+      "result": {
+        "checks": {
+          "failures": [],
+          "inventory_hash": "27f10f9677d964c41df62e1ac2072dfc25e68d5f3b1d4846ed430cf026496b7e",
+          "missing_tests": [],
+          "packages": 1
+        },
+        "error": "",
+        "evidence_hash": "b3b593e48b7d23b59a097308bfb4fabe37a82bc3b9f2b95ac7abe0a3848385cc",
+        "outcome": "VERIFIED",
+        "policy_hash": "d2e2abc09fc1dac1ec0c5dc32a6e74677d43af9fffe8ef2e5cd7fa47c5e6ac58",
+        "review": [
+          {
+            "id": "API",
+            "quote": "The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input.",
+            "reason": "The release notes explicitly state that parse(input) and its {value, errors} return shape are unchanged. The CI artifact documents a passing run (passed true, failed 0, 12 tests) and says its API regression tests cover success and malformed input. It also says parse(input) keeps its signature and the same {value, errors} shape. This assesses the documented claims only and does not show independently reproduced behavior.",
+            "role": "release_notes",
+            "status": "PASS"
+          }
+        ],
+        "round": 2
+      },
+      "reviewer": "0x67da51fd9ac1d52f34f5d01d06da8548979fc514",
+      "round": 2,
+      "state": "FINAL"
+    }
+  },
+  "live_semantic_consensus_verified": true,
+  "finalized_case": "2",
+  "scope": "Locked documented-evidence criterion; synthetic source/report fixtures, not independently reproduced software behavior."
 }
