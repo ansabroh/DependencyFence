@@ -4,9 +4,9 @@ Deploy `contracts/dependency_fence.py` as a single file in [GenLayer Studio](htt
 
 Use **Normal (Full Consensus)**; do not select Leader Only. Use Studio's built-in wallet; no wallet seed or private key is needed in this repository. This is a Studio/Studionet contract, not a mainnet audit.
 
-Contract: [0x895D619BD22358dDbD32CA069c9903208Eb92411](https://explorer-studio.genlayer.com/address/0x895D619BD22358dDbD32CA069c9903208Eb92411)
+Contract: [0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290](https://explorer-studio.genlayer.com/address/0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290)
 
-Deployment transaction: [0xa8646580012da490de9875d3216bac649e16a1d1c25f72bb16c6b85ea09c3cad](https://explorer-studio.genlayer.com/transactions/0xa8646580012da490de9875d3216bac649e16a1d1c25f72bb16c6b85ea09c3cad)
+Deployment transaction: [0xeab10ce4be3adbefa22e67bacc525f87f15357df7fd25cf34f8b182180a4de04](https://explorer-studio.genlayer.com/tx/0xeab10ce4be3adbefa22e67bacc525f87f15357df7fd25cf34f8b182180a4de04)
 
 ## Full lifecycle
 

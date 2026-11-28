@@ -1,0 +1,12 @@
+{
+  "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+  "failed": 0,
+  "passed": true,
+  "requirement_ids": [
+    "API"
+  ],
+  "schema": 1,
+  "skipped": 0,
+  "summary": "Synthetic CI fixture: all 12 tests pass. parse(input) retains its input signature and returns the same {value, errors} object shape; API regression tests cover success and malformed input. Rechecked compatibility: no migration is required.",
+  "tests": 12
+}

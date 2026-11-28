@@ -178,3 +178,14 @@ def test_manifest_must_match_target_commit(env):
 def test_json_limits(env):
     for raw in ('{"a":1,"a":2}','{"a":NaN}','x'*32001):
         with pytest.raises(ValueError):env.w.parse(raw)
+
+
+def test_reviewer_string_encoding_regression(env):
+    e=env
+    with pytest.raises(ValueError):e.c.create(e.w.canonical(e.p),int(REVIEWER,16))
+    with pytest.raises(ValueError):e.c.create(e.w.canonical(e.p),'0x'+'0'*40)
+    with pytest.raises(ValueError):e.c.create(e.w.canonical(e.p),'not-address')
+    cid=e.c.create(e.w.canonical(e.p),'0x'+'Ab'*20)
+    e.w.gl.message.sender_address='0x'+'aB'*20
+    e.c.lock(cid)
+    assert json.loads(e.c.get_case(cid))['state']=='LOCKED'

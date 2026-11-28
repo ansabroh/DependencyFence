@@ -2,7 +2,7 @@
 
 A standalone GenLayer Intelligent Contract for evidence-backed dependency upgrade assessments. It locks security and compatibility requirements, checks commit-pinned npm lockfiles and reports, and uses independently reproduced AI reasoning for compatibility claims.
 
-**Contract:** [0x895D619BD22358dDbD32CA069c9903208Eb92411](https://explorer-studio.genlayer.com/address/0x895D619BD22358dDbD32CA069c9903208Eb92411) · GenLayer Studio / Studionet
+**Contract:** [0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290](https://explorer-studio.genlayer.com/address/0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290) · GenLayer Studio / Studionet
 
 **Scope:** An assessment of submitted evidence against an agreed policy, never a guarantee of vulnerability-free software. Current adapter supports npm package-lock v3 with exact stable semantic versions. The supplied example package, reports and release notes are explicitly synthetic.
 
@@ -50,6 +50,6 @@ npm ci
 npm run schema
 ```
 
-57 tests cover all four outcomes, nested version mismatches, prohibited dependencies, CVSS boundaries, CI coverage mapping, malformed inputs, hash/byte mismatch, unsafe URLs, fabricated quotes, independent validator rejection, roles, challenge bounds, finality and receipt integrity. One test executes the actual pinned SDK with mocked I/O; tests are not live multi-node evidence.
+58 tests cover all four outcomes, nested version mismatches, prohibited dependencies, CVSS boundaries, CI coverage mapping, malformed inputs, hash/byte mismatch, unsafe URLs, fabricated quotes, independent validator rejection, roles, challenge bounds, finality and receipt integrity. One test executes the actual pinned SDK with mocked I/O; tests are not live multi-node evidence.
 
 See [DEPLOYMENT.md](DEPLOYMENT.md), [SECURITY.md](SECURITY.md), [SUBMISSION.md](SUBMISSION.md) and [docs/architecture.md](docs/architecture.md).

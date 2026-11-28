@@ -8,6 +8,7 @@ sys.path.insert(0,str(Path(__file__).parents[1]/'scripts'))
 from make_fixtures import generate
 
 def setup_sdk(vm,deploy,alice,bob):
+    vm.check_pickling=True
     c=deploy('contracts/dependency_fence.py',sdk_version='v0.2.16')
     from genlayer import Address,gl
     from genlayer.py.types import Lazy
@@ -16,7 +17,7 @@ def setup_sdk(vm,deploy,alice,bob):
     nondet=gl.vm.run_nondet
     nondet.lazy=lambda leader,validator:Lazy(lambda:nondet(leader,validator))
     vm.warp('2026-11-28T14:00:00Z');gl.message_raw['datetime']='2026-11-28T14:00:00Z'
-    vm.sender=alice;p,b=generate();cid=c.create(json.dumps(p),Address(bob))
+    vm.sender=alice;p,b=generate();cid=c.create(json.dumps(p),str(Address(bob)))
     vm.sender=bob;c.lock(cid);vm.sender=alice
     pins=[dict(role=r,commit='a'*40,path='evidence/'+r,sha256=hashlib.sha256(b[r].encode()).hexdigest(),bytes=len(b[r].encode())) for r in b]
     c.submit(cid,json.dumps(pins))

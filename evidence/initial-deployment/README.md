@@ -1,0 +1,2 @@
+Initial deployment is superseded. Studio encoded the Address-annotated reviewer argument as an integer, leaving case 1 unable to lock. No successful assessment was claimed. The final release requires an explicit validated address string and compares normalized lowercase addresses. Regression tests cover integer rejection and mixed-case authorization.
+Failed lock transaction: 0xd8056e088df216801c8bb2b77695ed863b13b4f41a53ee8d6c8de4aad3feb802

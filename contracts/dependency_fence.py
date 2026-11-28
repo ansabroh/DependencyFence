@@ -237,28 +237,30 @@ class DependencyFence(gl.Contract):
         self.cases[case_id] = canonical(c)
 
     @gl.public.write
-    def create(self, policy_json: str, reviewer: Address) -> str:
+    def create(self, policy_json: str, reviewer: str) -> str:
         p = policy_check(parse(policy_json, 10000))
-        owner = str(gl.message.sender_address)
-        require(str(reviewer).lower() not in (owner.lower(), "0x" + "0" * 40), "distinct reviewer required")
+        owner = str(gl.message.sender_address).lower()
+        require(type(reviewer) is str and re.fullmatch(r"0x[0-9a-fA-F]{40}", reviewer) is not None, "reviewer must be a hex address string")
+        reviewer = reviewer.lower()
+        require(reviewer not in (owner, "0x" + "0" * 40), "distinct reviewer required")
         require(p["scan_before"] <= now(), "scan window must end before creation")
         cid = str(self.next_id)
         self.next_id = u256(int(self.next_id) + 1)
-        c = {"owner": owner, "reviewer": str(reviewer), "policy": p, "policy_hash": sha(canonical(p)), "state": "DRAFT", "round": 0, "receipt_count": 0, "head": "0" * 64, "pins": [], "result": None, "finalize_at": 0}
+        c = {"owner": owner, "reviewer": reviewer, "policy": p, "policy_hash": sha(canonical(p)), "state": "DRAFT", "round": 0, "receipt_count": 0, "head": "0" * 64, "pins": [], "result": None, "finalize_at": 0}
         self._save(cid, c, "CREATE", {"policy_hash": c["policy_hash"]})
         return cid
 
     @gl.public.write
     def lock(self, case_id: str) -> None:
         c = self._get(case_id)
-        require(str(gl.message.sender_address) == c["reviewer"] and c["state"] == "DRAFT", "reviewer must lock draft")
+        require(str(gl.message.sender_address).lower() == c["reviewer"] and c["state"] == "DRAFT", "reviewer must lock draft")
         c["state"] = "LOCKED"
         self._save(case_id, c, "LOCK", {"policy_hash": c["policy_hash"]})
 
     @gl.public.write
     def submit(self, case_id: str, pins_json: str) -> None:
         c = self._get(case_id)
-        require(str(gl.message.sender_address) == c["owner"] and c["state"] == "LOCKED", "owner must submit locked case")
+        require(str(gl.message.sender_address).lower() == c["owner"] and c["state"] == "LOCKED", "owner must submit locked case")
         c["pins"] = pins_check(pins_json)
         require(next(x for x in c["pins"] if x["role"] == "manifest")["commit"] == c["policy"]["target_commit"], "manifest must be at target commit")
         c["round"] = 1
@@ -335,7 +337,7 @@ class DependencyFence(gl.Contract):
     @gl.public.write
     def challenge(self, case_id: str, pins_json: str, reason: str) -> None:
         c = self._get(case_id)
-        require(str(gl.message.sender_address) in (c["owner"], c["reviewer"]), "only parties can challenge")
+        require(str(gl.message.sender_address).lower() in (c["owner"], c["reviewer"]), "only parties can challenge")
         require(c["state"] == "REVIEWED" and now() < c["finalize_at"] and c["round"] < 3, "challenge unavailable")
         text(reason, 10, 600)
         pins = pins_check(pins_json)

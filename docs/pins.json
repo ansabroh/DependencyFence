@@ -1,0 +1,30 @@
+[
+  {
+    "role": "manifest",
+    "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+    "path": "fixtures/package-lock.json",
+    "sha256": "67a29156043445d07bd85cffac6d60956933e2f827ae79de3bae5e8dd6907361",
+    "bytes": 325
+  },
+  {
+    "role": "vulnerabilities",
+    "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+    "path": "fixtures/vulnerabilities.json",
+    "sha256": "4ec63e3f32dc629086e2dc71e1df8d1f1a1f406f8ec758506cd61e9da3074e35",
+    "bytes": 310
+  },
+  {
+    "role": "release_notes",
+    "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+    "path": "fixtures/release_notes.txt",
+    "sha256": "3dcb82dd9c0b3d8a76b9ba22dde151075cd3cc6bec76abd1da34b02696cd2df6",
+    "bytes": 234
+  },
+  {
+    "role": "ci",
+    "commit": "43a645a3723d3557c9aea3d06c7cf2096992588d",
+    "path": "fixtures/ci.json",
+    "sha256": "ea4677575fb1a487fbc76742bd1f9f10857d76b579fc8b16bdccdf4af9946bd9",
+    "bytes": 381
+  }
+]

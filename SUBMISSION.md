@@ -9,7 +9,7 @@ DependencyFence is a standalone GenLayer Intelligent Contract that assesses depe
 **Evidence:**
 
 - Repository: https://github.com/ansabroh/DependencyFence
-- Contract: https://explorer-studio.genlayer.com/address/0x895D619BD22358dDbD32CA069c9903208Eb92411
+- Contract: https://explorer-studio.genlayer.com/address/0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290
 - Source: https://github.com/ansabroh/DependencyFence/blob/main/contracts/dependency_fence.py
 - Tests: https://github.com/ansabroh/DependencyFence/tree/main/tests
 - Deployment evidence: https://github.com/ansabroh/DependencyFence/tree/main/evidence

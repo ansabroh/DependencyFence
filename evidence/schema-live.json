@@ -44,7 +44,7 @@
         ],
         [
           "reviewer",
-          "address"
+          "string"
         ]
       ],
       "kwparams": {},

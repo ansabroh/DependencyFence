@@ -1,9 +1,20 @@
 {
   "network": "GenLayer Studio / Studionet",
   "chain_id": 61999,
-  "address": "0x895D619BD22358dDbD32CA069c9903208Eb92411",
-  "explorer_url": "https://explorer-studio.genlayer.com/address/0x895D619BD22358dDbD32CA069c9903208Eb92411",
-  "transactions": [{"action":"deploy","hash":"0xa8646580012da490de9875d3216bac649e16a1d1c25f72bb16c6b85ea09c3cad"}],
-  "case_ids": [],
+  "address": "0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+  "explorer_url": "https://explorer-studio.genlayer.com/address/0xDAb8BC3a4965246f57e783fE3fA7eC301dA62290",
+  "transactions": [
+    {
+      "action": "deploy",
+      "hash": "0xeab10ce4be3adbefa22e67bacc525f87f15357df7fd25cf34f8b182180a4de04"
+    },
+    {
+      "action": "create",
+      "hash": "0x6615b0d81415f8642626dc3b6583643fe20c7e9217a575abe12ca71d2ae94f66"
+    }
+  ],
+  "case_ids": [
+    "1"
+  ],
   "live_semantic_consensus_verified": false
 }
