@@ -1,0 +1,13 @@
+{
+  "commit": "48411a9cca227e9789a3f165a8f7579d8ec53fab",
+  "inventory": {
+    "node_modules/fence-example": {
+      "name": "fence-example",
+      "version": "2.1.0"
+    }
+  },
+  "scanned_at": 1795830000,
+  "scanner": "synthetic-fixture/1 (not a real security scan)",
+  "schema": 1,
+  "vulnerabilities": []
+}

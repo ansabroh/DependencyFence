@@ -1,0 +1,1 @@
+Synthetic release notes for fence-example 2.1.0. The parse(input) API and its {value, errors} return shape are unchanged. API regression tests cover both successful parses and malformed input. No compatibility workaround is required.
